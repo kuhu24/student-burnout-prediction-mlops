@@ -1,0 +1,28 @@
+{
+  "burnout": {
+    "mae": 0.0025,
+    "rmse": 0.0029,
+    "r2": 1.0
+  },
+  "gradientboosting": {
+    "mae": 1.1066,
+    "rmse": 1.9801,
+    "r2": 0.9957
+  },
+  "linearregression": {
+    "mae": 0.0025,
+    "rmse": 0.0029,
+    "r2": 1.0
+  },
+  "randomforest": {
+    "mae": 1.5956,
+    "rmse": 2.6154,
+    "r2": 0.9924
+  },
+  "best_model_residuals": {
+    "mean": -0.0,
+    "std": 0.0029,
+    "max_abs": 0.0052
+  },
+  "best_model_name": "LinearRegression"
+}
